@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "458568545630",
+    "firebase_url": "https://iot-water-system-dd049-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "iot-water-system-dd049",
+    "storage_bucket": "iot-water-system-dd049.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458568545630:android:81ec985983e056113ecbcf",
+        "android_client_info": {
+          "package_name": "com.floodaware.flood_aware"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtvaeVNlMoM3tZtQaAmTlZ8Hfbyu0YsMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458568545630:android:34649a54329e0ddc3ecbcf",
+        "android_client_info": {
+          "package_name": "com.mycompany.floodaware"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtvaeVNlMoM3tZtQaAmTlZ8Hfbyu0YsMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458568545630:android:9a0f7ffa467e189d3ecbcf",
+        "android_client_info": {
+          "package_name": "com.project.floodaware"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtvaeVNlMoM3tZtQaAmTlZ8Hfbyu0YsMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
